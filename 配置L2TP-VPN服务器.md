@@ -23,7 +23,9 @@
     - username: "user1"                                                            
       password: "password1"                                                        
     - username: "user2"                                                            
-      password: "password2"  
+      password: "password2" 
+
+  openswan_l2tp_bind_ip: 192.168.1.14  #如果服务器有多块网卡，请配置这个地址为你想使用的IP
   ```
 
 3. 执行
