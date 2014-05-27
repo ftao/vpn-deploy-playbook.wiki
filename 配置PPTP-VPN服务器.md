@@ -19,10 +19,10 @@
   ```
   pptp_use_radius: false
   pptp_users:                                                                     
-   - username: "user1"                                                                                                            
-     password: "password1"                                                           
-   - username: "user2"                                                           
-     password: "password2" 
+    - username: "user1"                                                                                                            
+      password: "password1"                                                           
+    - username: "user2"                                                           
+      password: "password2" 
   ```
 
 3. 执行
