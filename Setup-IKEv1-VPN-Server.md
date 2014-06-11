@@ -22,10 +22,10 @@
   ipsec_enable_l2tp: false
   ipsec_psk: ipsecworks
 
-  ipsec_use_radius: true
-  ipsec_radius_servers:
-    - host: 127.0.0.1
-      secret: some-radius-secret
+  ipsec_use_radius: false
+  ikev1_users:
+    - username: "testuser"
+      password: "changeme"
   ```
 
 3. 执行
