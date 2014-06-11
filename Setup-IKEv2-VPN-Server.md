@@ -15,11 +15,24 @@
   testvm 
   ```
 
-2. 在本地生成证书
+2. 生成证书
    ```
-   TODO: 
+   #generate ca key 
+   ipsec pki --gen --outform pem > caKey.pem
+   ipsec pki --self --in caKey.pem --dn "C=CH, O=strongSwan, CN=strongSwan CA" --ca --outform pem > caCert.pem
+   ```
+   
+   ```
+   #generate server key 
+   ipsec pki --gen --outform pem > serverKey.pem
+   ipsec pki --pub --in serverKey.pem | ipsec pki --issue --cacert caCert.pem --cakey caKey.pem --dn "C=CH,O=strongSwan, CN=$SERVER_IP_OR_DOMAIN" --san="$SERVER_IP_OR_DOMAIN" --flag serverAuth --flag ikeIntermediate --outform pem > serverCert.pem
    ```
 
+   ```
+   #generate client key 
+   ipsec pki --gen --outform pem > clientKey.pem
+   ipsec pki --pub --in clientKey.pem | ipsec pki --issue --cacert caCert.pem --cakey caKey.pem --dn "C=CH, O=strongSwan, CN=client" --outform pem > clientCert.pem
+   ```
 3. 在 `hosts_vars/testvm.yml` 配置如下变量
 
   ```
@@ -28,13 +41,15 @@
   ipsec_cert: ipsec.cert
   ipsec_key: ipsec.key
 
-  ipsec_use_radius: true
-  ipsec_radius_servers:
-    - host: 127.0.0.1
-      secret: some-radius-secret
+  ipsec_use_radius: false
   ```
 
 3. 执行
   ```
   ansible-playbook  ipsec.yml  -l testvm
   ```
+
+
+# 参考资料
+
+http://blog.ltns.info/linux/pure_ipsec_multi-platform_vpn_client_debian_vps/
