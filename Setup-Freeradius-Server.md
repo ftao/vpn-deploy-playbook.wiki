@@ -10,7 +10,7 @@
   testvm 
   ```
 
-2. add/edit config in  `hosts_vars/testvm.yml`
+2. add/edit config in  `host_vars/testvm.yml`
 
   ```
   mysql_root_password: "mysql-root-password"
