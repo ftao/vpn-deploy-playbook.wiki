@@ -14,7 +14,7 @@
   testvm 
   ```
 
-2. 在 `hosts_vars/testvm.yml` 配置如下变量
+2. 在 `host_vars/testvm.yml` 配置如下变量
   ```
   ipsec_psk: "some-psk"                                                            
   l2tp_under_ipsec: true                                                                                                            
