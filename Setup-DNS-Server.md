@@ -10,7 +10,7 @@ Setup a sane dns server that free of dns poisoning .
   testvm 
   ```
 
-2. (Optional)  Config sane upstream dns servers & china upstream dns server . You can skip this step, the default config usually works well . 
+2. (Optional) Edit host_vars/testvm.yml , config sane upstream dns servers & china upstream dns server . You can skip this step, the default config usually works well . 
   ```
   sane_upstream:
     - 8.8.8.8
