@@ -33,7 +33,7 @@
    ipsec pki --gen --outform pem > clientKey.pem
    ipsec pki --pub --in clientKey.pem | ipsec pki --issue --cacert caCert.pem --cakey caKey.pem --dn "C=CH, O=strongSwan, CN=client" --outform pem > clientCert.pem
    ```
-3. 在 `hosts_vars/testvm.yml` 配置如下变量
+3. 在 `host_vars/testvm.yml` 配置如下变量
 
   ```
   ipsec_enable_ikev2: true
