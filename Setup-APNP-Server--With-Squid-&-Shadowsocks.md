@@ -29,9 +29,9 @@
    ```
    shadowsocks_provider: 'libev'   # 一定要用这个版本，应为用到转发模式                                                                                                                     
    shadowsocks_servers:                                                                                                                                    
-      default:                                                                       
-      port: 8838                                                                 
-      password: "some-password"                                 
+     default:                                                                       
+       port: 8838                                                                 
+       password: "some-password"                                 
    ```
 
 4. 执行 
