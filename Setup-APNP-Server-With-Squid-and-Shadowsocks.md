@@ -27,7 +27,7 @@
    ```
 3. 在 `hosts_vars/testvm2.yml` 配置 shadowsocks 服务器
    ```
-   shadowsocks_provider: 'libev'   # 一定要用这个版本，应为用到转发模式                                                                                                                     
+   shadowsocks_provider: 'libev'   # 一定要用这个版本，因为用到转发模式                                                                                                                     
    shadowsocks_servers:                                                                                                                                    
      default:                                                                       
        port: 8838                                                                 
