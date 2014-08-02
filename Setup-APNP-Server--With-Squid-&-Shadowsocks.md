@@ -6,7 +6,7 @@
 3. ubuntu 14.04 或者更高版本
 4. 拥有root权限
 
-# 国内服务器
+# 步骤
 
 1. 在 ansible_hosts 中加入你的服务器信息.
   ```
@@ -15,6 +15,8 @@
 
   [apnp-frontend]
   testvm1 
+  [apnp-backend]
+  testvm2 
   ```
 
 2. 在 `hosts_vars/testvm1.yml` 配置连接到国外服务器的 shadowsocks 连接
