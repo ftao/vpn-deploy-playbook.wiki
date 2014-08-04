@@ -30,7 +30,7 @@
    ss_server_port: 8838                                                             
    ss_server_password: "some-password" 
    ```
-3. 配置**国外服务器**的参数, 在 `hosts_vars/testvm2.yml` 配置要提供的shadowsocks 服务的端口和密码
+3. 配置**国外服务器**的参数, 在 `hosts_vars/testvm2.yml` 配置要提供的shadowsocks 服务的端口和密码. 和第二步中配置的端口和密码应该要一致。 
    ```
    shadowsocks_provider: 'libev'   # 一定要用这个版本，因为用到转发模式                                                                                                                     
    shadowsocks_servers:                                                                                                                                    
