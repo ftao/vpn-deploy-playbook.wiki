@@ -20,7 +20,7 @@
   ipsec_enable_l2tp: false
   ipsec_enable_ikev1: false
   ipsec_enable_ikev2: true
-  ipsec_cert_auto: true
+  ipsec_cert_auto: true         ＃自动生成各种证书和密钥
   ikev2_users:
     - username: "user1"
       password: "pass1"
