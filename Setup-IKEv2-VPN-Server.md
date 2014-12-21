@@ -35,4 +35,6 @@
   ansible-playbook  ipsec.yml  -l testvm.example.com
   ```
 
-4. 在你的 iOS 设备上使用 Safari 访问  `http://testvm.exmaple.com:9441/ios8-profile/user1.mobileconfig`  安装描述文件。 之后在VPN 列表中就会出现对应的VPN 项目， 选中后连接就可以了。 
+# 客户端 - iOS 8 
+
+在你的 iOS 设备上使用 Safari 访问  `http://testvm.exmaple.com:9441/ios8-profile/user1.mobileconfig`  安装描述文件。 之后在VPN 列表中就会出现对应的VPN 项目， 选中后连接就可以了。 
