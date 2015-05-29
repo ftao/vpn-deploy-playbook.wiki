@@ -2,13 +2,15 @@
 
 目前包含的模块如下，大部分模块都处于基本可用，但是没有经过详细测试的状态。也有一些模块已经实现，但没有列在这里，希望网友一起补充说明。
 
-* PPTP
-* L2TP (over ipsec , with pre-shared key)
+* [PPTP](https://github.com/ftao/vpn-deploy-playbook/wiki/配置PPTP-VPN服务器)
+* [L2TP (over ipsec , with pre-shared key)](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-L2TP-VPN-Server--(Using-Strongswan))
+* [SigmaVPN](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-SigmaVPN--Tunnel)
 * OpenVPN
-* IKEV1
-* IKEV2
+* [IKEV1](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-IKEv1-VPN-Server)
+* [IKEV2](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-IKEv2-VPN-Server)
 * Shadowsocks
-* ChinaDNS
+* [DNS](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-DNS-Server)
+* [ChinaDNS](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-ChinaDNS)
 * COW
-* spdy-proxy
-* apnp (squid + shadowsocks tunnel)
+* [spdy-proxy](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-SPDY-Proxy)
+* [APNP (squid + shadowsocks tunnel)](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-APNP-Server-With-Squid-and-Shadowsocks)
