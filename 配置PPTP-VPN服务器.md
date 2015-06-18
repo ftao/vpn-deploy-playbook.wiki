@@ -28,7 +28,7 @@
 3. 如果你使用radius 服务器做认证，在 `host_vars/testvm.yml` 中配置如下变量
   ```
   pptp_use_radius: true
-  pptp_pptp_radius_servers:
+  pptp_radius_servers:
     - host:  ip.of.radius-server-1   #请填写radius 服务器的IP 地址或者域名
       secret: some-radius-secret   #请填写radius 服务器的密钥                                                                
     - host:  ip.of.radius-server-2 
