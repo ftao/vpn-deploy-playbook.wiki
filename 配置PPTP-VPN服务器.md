@@ -14,7 +14,7 @@
   testvm 
   ```
 
-2. 在 `host_vars/testvm.yml` 配置如下变量
+2. 如果不使用radius 服务器做认证，在 `host_vars/testvm.yml` 配置如下变量
 
   ```
   pptp_use_radius: false
@@ -25,6 +25,17 @@
       password: "password2" 
   ```
 
+3. 如果你使用radius 服务器做认证，在 `host_vars/testvm.yml` 中配置如下变量
+  ```
+  pptp_use_radius: true
+  pptp_pptp_radius_servers:
+    - host:  ip.of.radius-server-1   #请填写radius 服务器的IP 地址或者域名
+      secret: some-radius-secret   #请填写radius 服务器的密钥                                                                
+    - host:  ip.of.radius-server-2 
+      auth_port: 5678               #如果服务器使用自定义的端口，请配置auth_port 和 acct_port 
+      acct_port: 5679
+      secret: some-radius-secret     
+  ```
 3. 执行
   ```
   ansible-playbook  pptp.yml  -l testvm
