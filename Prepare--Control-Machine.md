@@ -11,7 +11,7 @@ sudo pip install -U ansible
 ```
 cp ansible_hosts.example ansible_hosts
 ``` 
-Then open `ansible_hosts` with your favorite editor .  
+Then open `ansible_hosts` with your favorite editor , add your server to the file . 
 Please read the document at  [http://docs.ansible.com/intro_inventory.html](http://docs.ansible.com/intro_inventory.html)  for syntax for the inventory file. 
 
 
