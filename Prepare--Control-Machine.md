@@ -26,7 +26,7 @@ To add server to a group, for example , if the server is act as a pptp server
 servername.example.com 
 ```
 
-## customize group or server variable / options 
+## customize group or server variable 
 In mostcases , there will be default values for a certain variables, located in `group_vars/`
 please copy the example file from `group_vars/some-group.yml.example` to `group_vars/some-group.yml` . 
 If may want to change the variable in the file . 
