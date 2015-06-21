@@ -1,13 +1,14 @@
 # Prepare Control Machine 
 
-## For Ubuntu  
+## install ansible
 
-### install ansible 
+for Ubuntu 
 ```
 sudo apt-get install python-pip
 sudo pip install -U ansible
 ```
-### prepare inventory file   
+
+## prepare inventory file   
 ```
 cp ansible_hosts.example ansible_hosts
 ``` 
