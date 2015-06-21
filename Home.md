@@ -1,5 +1,7 @@
 本项目是一些安装配置 VPN 服务或者代理服务的 [Ansible Playbook](http://docs.ansible.com/playbooks.html)。 
 
+如果不是很熟悉 `ansible`, 请先阅读 [准备控制机](/ftao/vpn-deploy-playbook/wiki/%E5%87%86%E5%A4%87%E6%8E%A7%E5%88%B6%E6%9C%BA) 和 [Ansible](http://docs.ansible.com/) 的文档。 
+
 目前包含的模块如下，大部分模块都处于基本可用，但是没有经过详细测试的状态。也有一些模块已经实现，但没有列在这里，希望网友一起补充说明。
 
 * [PPTP](https://github.com/ftao/vpn-deploy-playbook/wiki/配置PPTP-VPN服务器)
