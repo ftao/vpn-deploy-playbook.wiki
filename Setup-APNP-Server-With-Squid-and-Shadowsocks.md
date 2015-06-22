@@ -8,7 +8,7 @@
 
 # 系统架构
 
-国内服务器 (HTTP 代理服务器) -> 国内服务器 Shadowsocks 客户端  -> 国内服务器 shadowsocks 服务端 -> 国外服务器 Squid -> 目的网站  
+国内服务器 (HTTP 代理服务器) -> 国内服务器 Shadowsocks 客户端  -> 国外服务器 shadowsocks 服务端 -> 国外服务器 Squid -> 目的网站  
 
 
 # 步骤
