@@ -13,28 +13,20 @@
   testvm 
   ```
 
-2. 在 `hosts_vars/testvm.yml` 配置如下变量
-
+2. copy `group_vars/spdy_proxy.yml.example` to `group_vars/spdy_proxy.yml`
+3. edit `group_vars/spdy_proxy.yml` , point `nghttpx_private_key_file` and `nghttpx_certificate_file` to the right files. 
    ```
-   spdy_proxy_hostname: "spdy.exmpale.com"
-   spdy_proxy_listen_port: 8443
-   spdy_proxy_cert: /path/to/spdy.exmpale.com.crt
-   spdy_proxy_private_key: /path/to/spdy.exmpale.com.key
-
-   #uncomment these if you want use a raidus server
-   #spdy_proxy_auth_method: "radius"
-   #spdy_proxy_radius_server: "127.0.0.1"  #change this to your radius server 
-   #spdy_proxy_radius_secret: "some-radius-password"  #chang this to your radius secret 
-
-   #uncomment these if you want use a simple user/password 
-   #spdy_proxy_auth_method: "basic"
-   #spdy_proxy_username: "spdy"
-   #spdy_proxy_password: "somepassword"
+   nghttp2_with_spdylay: true
+   nghttp2_enable_nghttpx: true
+   nghttpx_listen_port: 9443
+   nghttpx_backend_port: 3128
+   nghttpx_private_key_file: 'spdy.example.com.key'
+   nghttpx_certificate_file: 'spdy.example.com.crt'
   ```
 
-3. run the playbook 
+4. run the playbook 
   ```
   ansible-playbook  spdy-proxy.yml  -l testvm
   ```
 
-4. the spdy proxy is up & running on port 8443
+5. the spdy proxy is up & running on port 9443
