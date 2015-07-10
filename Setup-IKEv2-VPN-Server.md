@@ -39,14 +39,14 @@
 
 在你的 iOS 设备上使用 Safari 访问  `http://testvm.exmaple.com:9441/ios8-profile/user1.mobileconfig`  安装描述文件。 之后在VPN 列表中就会出现对应的VPN 项目， 选中后连接就可以了。 
 
-# 注意事项
-如果你没有完整的域名，想直接使用IP地址连接到服务器，请设置如下的变量. 
-```
-ipsec_use_ip_as_domain=true
-```
-
 # 客户端 - OS X
 1. 编辑group_vars目录中的文件ipsec.yml，设置`ipsec_osx: true`
 2. 下载[strongswan客户端](https://download.strongswan.org/osx/)
 3. 将服务器上的 `/etc/ipsec.d/certs/server_cert.pem` 文件（http://you_server:9441/osx/server_cert.pem)下载到本地。
 4. 打开 **Keychain Access.app**, 菜单：【文件】-> 【导入】。然后双击导入的证书，在【信任】栏下选择【始终信任】
+
+# 注意事项
+如果你没有完整的域名，想直接使用IP地址连接到服务器，请设置如下的变量. 
+```
+ipsec_use_ip_as_domain=true
+```
