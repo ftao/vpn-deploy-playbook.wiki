@@ -1,3 +1,5 @@
+**NOT WORKING YET , DONT READ **
+
 
 # System Requirement
 1. ubuntu 14.04 
