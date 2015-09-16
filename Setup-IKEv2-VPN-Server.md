@@ -47,5 +47,5 @@
 # 注意事项
 如果你没有完整的域名，想直接使用IP地址连接到服务器，请设置如下的变量. 
 ```
-ipsec_use_ip_as_domain=true
+ipsec_use_ip_as_domain: true
 ```
