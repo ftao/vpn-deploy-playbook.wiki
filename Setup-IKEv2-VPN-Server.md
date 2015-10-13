@@ -49,7 +49,7 @@
 ```
 ipsec_use_ip_as_domain: true
 ```
-如果生成的iOS 中配置文件不正确， 可以考虑设置 `ipsec_domain`, `ipsec_remote_address` 为可以正确访问的域名或者主机, 并且保证两者是一致的。
+如果生成的iOS 中配置文件不正确， 可以考虑设置 `ipsec_domain`, `ipsec_remote_address` 为可以正确访问的域名或者IP 地址, 并且保证两者是一致的。
 来保证生成的配置文件中的地址或者域名是正确的。 
 ```
 ipsec_domain: "ip or domain of the server"
