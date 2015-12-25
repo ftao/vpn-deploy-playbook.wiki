@@ -8,7 +8,7 @@
 
 ### 控制机准备工作
 
-请参考 [准备控制机](/ftao/vpn-deploy-playbook/wiki/准备控制机)
+请仔细阅读 [准备控制机](/ftao/vpn-deploy-playbook/wiki/准备控制机)，需要下载安装一些第三方的 Role 。
 
 ### 添加服务器，设置服务器变量
 
