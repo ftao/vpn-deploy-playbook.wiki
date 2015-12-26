@@ -8,6 +8,13 @@ sudo apt-get install python-pip
 sudo pip install -U ansible
 ```
 
+## clone this repo, install dependencies 
+```
+git clone https://github.com/ftao/vpn-deploy-playbook.git
+cd vpn-deploy-playbook
+ansible-galaxy install -r requirements.yml 
+```
+
 ## prepare inventory file   
 ```
 cp ansible_hosts.example ansible_hosts
