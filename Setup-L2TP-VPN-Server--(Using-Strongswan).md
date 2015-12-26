@@ -8,13 +8,13 @@
 
 1. 在 ansible_hosts 中加入你的服务器信息.
   ``` ini
-  testvm ansible_ssh_host=192.168.1.14 ansible_ssh_user=vagrant ansible_sudo=true
+  test.vpndeploy.com  ansible_ssh_user=root
 
   [ipsec]
-  testvm
+  test.vpndeploy.com
   ```
 
-2. 在 `hosts_vars/testvm.yml` 或 `group_vars/ipsec.yml` 配置如下变量
+2. 在 `hosts_vars/test.vpndeploy.com.yml` 或 `group_vars/ipsec.yml` 配置如下变量
 
   ``` yml
   ipsec_enable_ikev1: false 
