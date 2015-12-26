@@ -16,5 +16,5 @@
 * [DNS](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-DNS-Server)
 * [ChinaDNS](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-ChinaDNS)
 * COW
-* [spdy-proxy](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-SPDY-Proxy)
+* [https-proxy](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-HTTPS-Proxy)
 * [APNP (squid + shadowsocks tunnel)](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-APNP-Server-With-Squid-and-Shadowsocks)
