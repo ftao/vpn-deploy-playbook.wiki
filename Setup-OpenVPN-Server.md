@@ -14,7 +14,7 @@
   test.vpndeploy.com
   ```
 
-2. 在 `hosts_vars/test.vpndeploy.com.yml` 或 `group_vars/openvpn.yml` 配置如下变量
+2. 在 `host_vars/test.vpndeploy.com.yml` 或 `group_vars/openvpn.yml` 配置如下变量
 
   ``` yml
   openvpn_client_conf_file: "./client-config.ovpn"
