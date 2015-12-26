@@ -5,7 +5,7 @@
 目前包含的模块如下，大部分模块都处于基本可用，但是没有经过详细测试的状态。
 
 * [PPTP](https://github.com/ftao/vpn-deploy-playbook/wiki/配置PPTP-VPN服务器)
-* [L2TP (over ipsec , with pre-shared key)](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-L2TP-VPN-Server--(Using-Strongswan))
+* [L2TP](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-L2TP-VPN-Server--(Using-Strongswan))
 * [SigmaVPN](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-SigmaVPN--Tunnel)
 * OpenVPN
 * [IKEV1](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-IKEv1-VPN-Server)
