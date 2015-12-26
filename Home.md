@@ -9,7 +9,7 @@
 * [IKEV1](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-IKEv1-VPN-Server)
 * [IKEV2](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-IKEv2-VPN-Server)
 * [IKEV2 With Let's Encrypt](/ftao/vpn-deploy-playbook/wiki/Setup-IKEv2-VPN-Server-with-SSL-Certs-from-Let's-Encrypt)
-* [OpenConnect](https://github.com/ftao/vpn-deploy-playbook/wiki/setup-ocserv-server)
+* [OpenConnect](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-OpenConnect-VPN-Server)
 * [SigmaVPN](https://github.com/ftao/vpn-deploy-playbook/wiki/Setup-SigmaVPN--Tunnel)
 * OpenVPN
 * Shadowsocks
