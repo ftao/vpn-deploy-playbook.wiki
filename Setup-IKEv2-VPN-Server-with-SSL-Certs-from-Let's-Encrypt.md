@@ -2,7 +2,7 @@
 
 ### 准备工作
 1. 一台公开访问到的服务器， 安装 Ubuntu 14.04
-2. 将一个域名指向这台服务器
+2. 将一个域名指向这台服务器, 并且这个域名要和下面设置的 `ipsec_domain` 一致
 3. 如果服务器上已经运行着 Web 服务器(占用了443 端口), 请先暂时停止该服务。 
 4. 阅读并接受 Let’s Encrypt Subscriber Agreement，你可以下面的地址找到最新版本的协议 https://letsencrypt.org/repository/ . 
 
