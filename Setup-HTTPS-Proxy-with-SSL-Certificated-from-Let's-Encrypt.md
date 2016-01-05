@@ -20,6 +20,8 @@ test.vpndeploy.com ansible_ssh_user=root
 
 host_var file `host_vars/test.vpndeploy.com.yml`
 ```
+letsencrypt_email: "webmaster@test.vpndeploy.com"
+
 https_proxy_using_lets_encryt: true                                              
 https_proxy_domain: "{{ inventory_hostname }}"   
 
