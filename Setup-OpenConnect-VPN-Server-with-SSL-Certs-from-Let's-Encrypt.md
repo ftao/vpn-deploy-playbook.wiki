@@ -20,7 +20,7 @@ test.vpndeploy.com ansible_ssh_user=root
 host_var file `host_vars/test.vpndeploy.com.yml`
 
 ```
-letsencryt_email: "webmaster@test.vpndeploy.com"
+letsencrypt_email: "webmaster@test.vpndeploy.com"
 ocserv_domain: "test.vpndeploy.com"
 ocserv_users: 
   - username: demo
