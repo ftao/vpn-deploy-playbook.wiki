@@ -22,7 +22,7 @@ test.vpndeploy.com
 host_var file `host_vars/test.vpndeploy.com.yml`
 
 ```
-letsencryt_email: "webmaster@test.vpndeploy.com"
+letsencrypt_email: "webmaster@test.vpndeploy.com"
 ipsec_domain: "test.vpndeploy.com"
 ipsec_enable_ikev2: true
 ikeve2_users: 
