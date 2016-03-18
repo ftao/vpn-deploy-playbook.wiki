@@ -42,7 +42,7 @@
 # 客户端 - OS X
 1. 下载[strongswan客户端](https://download.strongswan.org/osx/)
 2. 将服务器上的 `/etc/ipsec.d/certs/server_cert.pem` 文件（http://you_server:9441/osx/server_cert.pem)下载到本地。
-3. 打开 **Keychain Access.app**, 菜单：【文件】-> 【导入】。然后双击导入的证书，在【信任】栏下选择【始终信任】
+3. 打开 **Keychain Access.app**, 选中左侧中的【系统】，点击菜单：【文件】-> 【导入】。然后双击导入的证书，在【信任】栏下选择【始终信任】
 
 # 注意事项
 如果你没有完整的域名，想直接使用IP地址连接到服务器，请设置如下的变量. 
